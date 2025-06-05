@@ -19,7 +19,7 @@ After starting, the backend will be available at:
 
 ❗Note: You might encounter errors in the terminal or browser DevTools if the required .env file is missing or incomplete.
 
-## ⚙️ Environment Variables (.env)
+### ⚙️ Environment Variables (.env)
 
 Create a `.env` file in the project root with the following structure:
 
