@@ -1,5 +1,3 @@
-# Solink Backend Wiki
-
 This is the backend service of the **Solink** project.  
 It is built with **Express.js** and uses **JavaScript** to handle business logic, routing, and API requests.
 
